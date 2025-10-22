@@ -1,0 +1,5 @@
+{
+  "name": "Symbiotic Restaking Challenge",
+  "description": "An interactive staking dashboard that simulates real Symbiotic APYs. Users are given test tokens to allocate into different vaults to maximize rewards and compete on a leaderboard.",
+  "requestFramePermissions": []
+}

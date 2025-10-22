@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Symbiotic Restaking Challenge</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'symbiotic-green': {
+                'DEFAULT': '#ADFF2F',
+                '50': '#F0FFDB',
+                '100': '#E6FFC2',
+                '200': '#D6FFA3',
+                '300': '#C1FF7A',
+                '400': '#ADFF2F',
+                '500': '#93E600',
+                '600': '#72B300',
+                '700': '#558700',
+                '800': '#3E6300',
+                '900': '#2C4700'
+              },
+              'symbiotic-gray': {
+                '900': '#121212',
+                '800': '#1E1E1E',
+                '700': '#2C2C2C',
+                '600': '#3A3A3A',
+                '500': '#505050',
+                '400': '#7d7d7d',
+              }
+            },
+            fontFamily: {
+              'sans': ['Inter', 'sans-serif'],
+              'mono': ['Roboto Mono', 'monospace'],
+            },
+          },
+        },
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-symbiotic-gray-900">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
